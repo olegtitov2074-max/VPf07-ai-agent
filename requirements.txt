@@ -1,0 +1,11 @@
+openai
+langchain
+langchain-openai
+duckduckgo-search
+ddgs
+requests
+python-dotenv
+pydantic
+qrcode[pil]
+python-telegram-bot
+pytest
